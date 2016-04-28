@@ -28,9 +28,26 @@
 
 ## 2. Sådan virker en handling
 **a.** Vælg laget med handlingen i ’Layers Panel’.
- 
+![](https://github.com/KarenFrederiksen/QGIS-vejledninger/blob/images/7.png) 
 **b.** Vælg ikonet for ’Kør objekt handling’ i attribut værktøjslinjen. Klik evt. på den lille pil ved siden af ikonet, hvis der er flere handlinger tilknyttet laget.
- 
-c. Klik på et af lagets objekter i kortet og resultatet af handlingen/søgningen åbnes i din standart browser.
+https://github.com/KarenFrederiksen/QGIS-vejledninger/blob/images/8.png 
+**c.** Klik på et af lagets objekter i kortet og resultatet af handlingen/søgningen åbnes i din standart browser.
 
 ## 3. Eksempler på handlinger
+Herunder findes de handlinger vi har opsat i Jammerbugt Kommune, jeg har markeret med _kursiv_ hvor handlingerne skal tilpasses i andre kommuner efter lagets datamodel eller kommunenavn/kode.
+Vi har opsat følgende handlinger (hvis du sidder med flere gode løsninger, så modtager vi dem meget gerne):
+
+På Jordstykke-laget er der linket til:
+Søg på grund på BBR.kommune.dk
+`https://bbr-kommune.dk/web/Ejendomme/Grund.aspx?id=_[% "Grund_ID" %]_`
+
+Søg på vurdering.skat.dk
+http://www.vurdering.skat.dk/borger/ejendomsvurdering/Vis.do?[%'KMNR=849'%][%'&EJDNR='%][% "Ejendomsnummer" %] [%'&&sideNavn=vejnvurd'%]
+Søg på mingrund.dk
+http://www.mingrund.dk/scripts/matrikel.asp?matrnr=[% "matrikelnummer" %][%'&ejlnr='%][% "landsejerlavskode" %]
+Tjek bygninger på geokoderen.dk
+https://www.geokoderen.dk/#grundid=[% "Grund_ID" %][%'kommune=849'%]
+
+På bygningslaget er der linket til:
+Tjek bygning på bbr.kommune.dk
+https://bbr-kommune.dk/web/Ejendomme/Bygning.aspx?id=[% "Bygning_ID" %]
