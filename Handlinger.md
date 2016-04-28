@@ -3,11 +3,11 @@
 
 **Indhold:** I denne guide vil du lære at opsætte og bruge forskellige handlinger/run feature actions på lagene. Handlingerne linker til div. eksterne søgninger på nettet, som f.eks. ejendomsvurderinger hos SKAT eller direkte links til geokoderen.
 
-[1. Opsætning](##Header1)
+[1. Opsætning](##1. Opsætning)
 
-[2. Sådan virker en handling](##Header2)
+[2. Sådan virker en handling](##2. Sådan virker en handling)
 
-[3. Eksempler på handlinger](##Header3)
+[3. Eksempler på handlinger](##3. Eksempler på handlinger)
 
 ## 1. Opsætning
 **a.** Dobbelt klik på det lag du gerne vil opsætte en handling for og vælg ’Handling’.
