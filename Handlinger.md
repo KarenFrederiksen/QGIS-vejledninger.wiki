@@ -27,4 +27,10 @@
 ![](https://github.com/KarenFrederiksen/QGIS-vejledninger/blob/images/6.png)
 
 ## 2. Sådan virker en handling
+**a.** Vælg laget med handlingen i ’Layers Panel’.
+ 
+**b.** Vælg ikonet for ’Kør objekt handling’ i attribut værktøjslinjen. Klik evt. på den lille pil ved siden af ikonet, hvis der er flere handlinger tilknyttet laget.
+ 
+c. Klik på et af lagets objekter i kortet og resultatet af handlingen/søgningen åbnes i din standart browser.
+
 ## 3. Eksempler på handlinger
