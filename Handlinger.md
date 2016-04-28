@@ -39,17 +39,22 @@ Vi har opsat følgende handlinger (hvis du sidder med flere gode løsninger, så
 
 _På Jordstykke-laget er der linket til:_
 Søg på grund på BBR.kommune.dk
+
 `https://bbr-kommune.dk/web/Ejendomme/Grund.aspx?id=[% "Grund_ID" %]`
 
 Søg på vurdering.skat.dk
+
 `http://www.vurdering.skat.dk/borger/ejendomsvurdering/Vis.do?[%'KMNR=849'%][%'&EJDNR='%][% "Ejendomsnummer" %] [%'&&sideNavn=vejnvurd'%]`
 
 Søg på mingrund.dk
+
 http://www.mingrund.dk/scripts/matrikel.asp?matrnr=[% "matrikelnummer" %][%'&ejlnr='%][% "landsejerlavskode" %]
 
 Tjek bygninger på geokoderen.dk
+
 `https://www.geokoderen.dk/#grundid=[% "Grund_ID" %][%'kommune=849'%]`
 
 _På bygningslaget er der linket til:_
+
 Tjek bygning på bbr.kommune.dk
 `https://bbr-kommune.dk/web/Ejendomme/Bygning.aspx?id=[% "Bygning_ID" %]`
