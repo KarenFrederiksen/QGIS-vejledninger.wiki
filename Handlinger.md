@@ -39,7 +39,7 @@ Vi har opsat følgende handlinger (hvis du sidder med flere gode løsninger, så
 
 På Jordstykke-laget er der linket til:
 Søg på grund på BBR.kommune.dk
-`https://bbr-kommune.dk/web/Ejendomme/Grund.aspx?id=_[% "Grund_ID" %]_`
+https://bbr-kommune.dk/web/Ejendomme/Grund.aspx?id=_[% "Grund_ID" %]_
 
 Søg på vurdering.skat.dk
 http://www.vurdering.skat.dk/borger/ejendomsvurdering/Vis.do?[%'KMNR=849'%][%'&EJDNR='%][% "Ejendomsnummer" %] [%'&&sideNavn=vejnvurd'%]
