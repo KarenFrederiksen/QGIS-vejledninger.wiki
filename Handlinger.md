@@ -38,7 +38,8 @@
 **c.** Klik på et af lagets objekter i kortet og resultatet af handlingen/søgningen åbnes i din standard browser.
 
 ## 3. Eksempler på handlinger
-Herunder findes de handlinger vi har opsat i Jammerbugt Kommune. 
+Herunder findes de handlinger vi har opsat i Jammerbugt Kommune.
+
 **HUSK at handlingerne skal tilpasses i andre kommuner efter lagets datamodel eller kommunenavn/kode.**
 
 _På Jordstykke-laget er der linket til:_
